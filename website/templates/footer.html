@@ -1,7 +1,13 @@
-<footer>
-    <div class="row">
+<footer class="container">
+    <div class="row mt-5">
         <div class="col-lg-12">
-            <p>Copyright &copy; Your Website Name 2021</p>
+            <p>Copyright &copy; Your Website Name 2021</p> // ✅ Buen uso de la etiqueta <p> para el texto de copyright
         </div>
     </div>
 </footer>
+
+// 💡 Considera actualizar el año automáticamente con JavaScript para que no quede obsoleto
+<script>
+    const year = new Date().getFullYear(); // 💡 Captura el año actual
+    document.querySelector('footer p').innerHTML = `Copyright &copy; Your Website Name ${year}`; // 💡 Actualiza el contenido del párrafo
+</script>
